@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LeadHive | Sales Development Expert</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: '#3b82f6',  // Blue-500
+              secondary: '#10b981', // Emerald-500
+              accent: '#6366f1',    // Indigo-500
+              light: '#f8fafc'      // Slate-50
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #f8fafc;
+      }
+      .hero-gradient {
+        background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+      }
+      .stat-card {
+        transition: all 0.3s ease;
+      }
+      .stat-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.05), 0 10px 10px -5px rgba(0, 0, 0, 0.02);
+      }
+      .testimonial-card {
+        transition: all 0.3s ease;
+        background-color: white;
+      }
+      .testimonial-card:hover {
+        transform: scale(1.02);
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+      }
+      .service-card {
+        background-color: white;
+        border: 1px solid #e2e8f0;
+      }
+      .nav-shadow {
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02), 0 2px 4px -1px rgba(0, 0, 0, 0.02);
+      }
+    </style>
+</head>
+<body class="font-sans">
+    <!-- Navigation -->
+    <nav class="bg-white text-gray-800 sticky top-0 z-50 nav-shadow">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-primary">LeadHive</a>
+            <div class="hidden md:flex space-x-8">
+                <a href="#home" class="hover:text-accent transition font-medium">Home</a>
+                <a href="#about" class="hover:text-accent transition font-medium">About</a>
+                <a href="#services" class="hover:text-accent transition font-medium">Services</a>
+                <a href="#results" class="hover:text-accent transition font-medium">Results</a>
+                <a href="#testimonials" class="hover:text-accent transition font-medium">Testimonials</a>
+                <a href="#contact" class="hover:text-accent transition font-medium">Contact</a>
+            </div>
+            <button class="md:hidden focus:outline-none text-gray-600">
+                <i data-feather="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-gradient text-gray-800 py-20">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0">
+                <h1 class="text-4xl md:text-5xl font-bold mb-6">Transform Your Pipeline With Strategic Lead Generation</h1>
+                <p class="text-xl mb-8 text-gray-600">I help businesses accelerate growth by delivering high-quality leads that convert into revenue. With data-driven strategies and proven methodologies, I'll help you fill your pipeline with qualified opportunities.</p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="https://calendly.com" target="_blank" class="bg-accent hover:bg-indigo-600 text-white font-bold py-3 px-6 rounded-lg text-center transition shadow-sm">Book Consultation</a>
+                    <a href="#services" class="bg-white hover:bg-gray-50 text-primary border border-gray-200 font-bold py-3 px-6 rounded-lg text-center transition shadow-sm">Learn More</a>
+                </div>
+            </div>
+            <div class="md:w-1/2 flex justify-center">
+                <img src="http://static.photos/technology/1024x576/42" alt="Lead Generation" class="rounded-lg shadow-xl max-w-full h-auto border border-gray-100">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/3 mb-10 md:mb-0 flex justify-center">
+                    <img src="http://static.photos/people/640x360/123" alt="Profile" class="rounded-full w-64 h-64 object-cover shadow-lg border-4 border-white">
+                </div>
+                <div class="md:w-2/3 md:pl-12">
+                    <h2 class="text-3xl font-bold text-primary mb-6">About Me</h2>
+                    <p class="text-lg text-gray-600 mb-6">I'm a passionate sales development professional with a track record of driving exceptional results for companies across various industries. My approach combines cutting-edge technology with human-centric outreach to create meaningful connections that convert.</p>
+                    <p class="text-lg text-gray-600 mb-6">With a background in both marketing and sales, I understand the complete buyer's journey and how to create touchpoints that accelerate the sales cycle. I don't just generate leads - I create qualified opportunities that align with your ideal customer profile.</p>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-10">
+                        <div class="stat-card bg-white p-6 rounded-lg text-center border border-gray-100">
+                            <p class="text-2xl font-bold text-primary">8+ Years</p>
+                            <p class="text-gray-600">Experience in lead generation</p>
+                        </div>
+                        <div class="stat-card bg-white p-6 rounded-lg text-center border border-gray-100">
+                            <p class="text-2xl font-bold text-primary">250%+</p>
+                            <p class="text-gray-600">Average meeting increase</p>
+                        </div>
+                        <div class="stat-card bg-white p-6 rounded-lg text-center border border-gray-100">
+                            <p class="text-2xl font-bold text-primary">$50M+</p>
+                            <p class="text-gray-600">Pipeline generated</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-primary text-center mb-16">My Services</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="service-card p-8 rounded-lg shadow-sm hover:shadow-md transition">
+                    <div class="text-accent mb-4">
+                        <i data-feather="target" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-4">Strategic Lead Generation</h3>
+                    <p class="text-gray-600">Comprehensive lead generation campaigns tailored to your ideal customer profile.</p>
+                </div>
+                <div class="service-card p-8 rounded-lg shadow-sm hover:shadow-md transition">
+                    <div class="text-accent mb-4">
+                        <i data-feather="mail" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-4">Outbound Email Sequences</h3>
+                    <p class="text-gray-600">Highly personalized, multi-touch email campaigns that generate responses.</p>
+                </div>
+                <div class="service-card p-8 rounded-lg shadow-sm hover:shadow-md transition">
+                    <div class="text-accent mb-4">
+                        <i data-feather="phone" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-4">Cold Calling Strategy</h3>
+                    <p class="text-gray-600">Script development and execution of high-converting cold calling campaigns.</p>
+                </div>
+                <div class="service-card p-8 rounded-lg shadow-sm hover:shadow-md transition">
+                    <div class="text-accent mb-4">
+                        <i data-feather="users" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-4">LinkedIn Outreach</h3>
+                    <p class="text-gray-600">Strategic connection and engagement campaigns on LinkedIn.</p>
+                </div>
+                <div class="service-card p-8 rounded-lg shadow-sm hover:shadow-md transition">
+                    <div class="text-accent mb-4">
+                        <i data-feather="layers" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-4">Multi-Channel Campaigns</h3>
+                    <p class="text-gray-600">Integrated campaigns combining email, phone, social, and direct mail.</p>
+                </div>
+                <div class="service-card p-8 rounded-lg shadow-sm hover:shadow-md transition">
+                    <div class="text-accent mb-4">
+                        <i data-feather="trending-up" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-4">Sales Process Optimization</h3>
+                    <p class="text-gray-600">Analysis and improvement of your existing sales development process.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proven Results Section -->
+    <section id="results" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-primary text-center mb-16">Proven Results</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div class="flex flex-col items-center">
+                    <img src="http://static.photos/finance/1024x576/55" alt="Results" class="rounded-lg shadow-sm mb-6 w-full border border-gray-100">
+                    <p class="text-lg text-gray-600 text-center">Implemented a multi-touch campaign for a SaaS company that increased qualified meetings by 250% while reducing customer acquisition cost by 30%.</p>
+                </div>
+                <div class="flex flex-col items-center">
+                    <img src="http://static.photos/technology/1024x576/56" alt="Results" class="rounded-lg shadow-sm mb-6 w-full border border-gray-100">
+                    <p class="text-lg text-gray-600 text-center">Developed and executed an account-based outreach strategy that generated $2.3M in pipeline within 90 days for a cybersecurity startup.</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6 mt-16">
+                <div class="bg-gray-50 p-6 rounded-lg text-center border border-gray-100">
+                    <p class="text-2xl font-bold text-primary">250%</p>
+                    <p class="text-gray-600">More qualified meetings</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg text-center border border-gray-100">
+                    <p class="text-2xl font-bold text-primary">$2.3M</p>
+                    <p class="text-gray-600">Pipeline in 90 days</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg text-center border border-gray-100">
+                    <p class="text-2xl font-bold text-primary">35%</p>
+                    <p class="text-gray-600">Response rate achieved</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg text-center border border-gray-100">
+                    <p class="text-2xl font-bold text-primary">4.8x</p>
+                    <p class="text-gray-600">ROI on campaign spend</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center mb-12 text-blue-900">What Clients Say</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="testimonial-card bg-gray-50 p-6 rounded-lg border border-gray-200" data-aos="fade-up">
+                    <div class="flex items-center mb-4">
+                        <img src="http://static.photos/people/200x200/1" alt="Client" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">Sarah Johnson</h4>
+                            <p class="text-sm text-gray-500">CEO, TechStart Inc.</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">"Ganiyu transformed our outbound strategy. We went from struggling to get meetings to having our pipeline full of qualified opportunities in just 3 months."</p>
+                    <div class="flex mt-4">
+                        <i data-feather="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                        <i data-feather="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                        <i data-feather="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                        <i data-feather="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                        <i data-feather="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                    </div>
+                </div>
+                <div class="testimonial-card bg-gray-50 p-6 rounded-lg border border-gray-200" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex items-center mb-4">
+                        <img src="http://static.photos/people/200x200/2" alt="Client" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">Michael Chen</h4>
+                            <p class="text-sm text-gray-500">VP Sales, CloudScale</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">"The lead generation framework Ganiyu implemented for our team has become our standard operating procedure. The results speak for themselves."</p>
+                    <div class="flex mt-4">
+                        <i data-feather="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                        <i data-feather="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                        <i data-feather="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                        <i data-feather="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                        <i data-feather="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                    </div>
+                </div>
+                <div class="testimonial-card bg-gray-50 p-6 rounded-lg border border-gray-200" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex items-center mb-4">
+                        <img src="http://static.photos/people/200x200/3" alt="Client" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">David Rodriguez</h4>
+                            <p class="text-sm text-gray-500">Founder, Finova</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">"Working with Ganiyu was a game-changer. His approach to targeted prospecting helped us break into new markets we'd been trying to penetrate for years."</p>
+                    <div class="flex mt-4">
+                        <i data-feather="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                        <i data-feather="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                        <i data-feather="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                        <i data-feather="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                        <i data-feather="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-12 grid md:grid-cols-3 gap-6">
+                <div class="bg-gray-100 rounded-lg overflow-hidden" data-aos="fade-up">
+                    <div class="aspect-w-16 aspect-h-9">
+                        <iframe class="w-full h-64" src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-bold">Sarah's Video Testimonial</h4>
+                    </div>
+                </div>
+                <div class="bg-gray-100 rounded-lg overflow-hidden" data-aos="fade-up" data-aos-delay="100">
+                    <div class="aspect-w-16 aspect-h-9">
+                        <iframe class="w-full h-64" src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-bold">Michael's Video Testimonial</h4>
+                    </div>
+                </div>
+                <div class="bg-gray-100 rounded-lg overflow-hidden" data-aos="fade-up" data-aos-delay="200">
+                    <div class="aspect-w-16 aspect-h-9">
+                        <iframe class="w-full h-64" src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-bold">David's Video Testimonial</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-primary text-center mb-16">Get In Touch</h2>
+            <div class="flex flex-col md:flex-row">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <div class="bg-gray-50 p-8 rounded-lg border border-gray-100">
+                        <h3 class="text-xl font-bold text-primary mb-6">Contact Information</h3>
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <i data-feather="mail" class="text-accent mr-4 mt-1"></i>
+                                <div>
+                                    <p class="font-bold text-gray-800">Email</p>
+                                    <a href="mailto:contact@leadhive.com" class="text-gray-600 hover:text-accent transition">contact@leadhive.com</a>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <i data-feather="linkedin" class="text-accent mr-4 mt-1"></i>
+                                <div>
+                                    <p class="font-bold text-gray-800">LinkedIn</p>
+                                    <a href="https://linkedin.com" target="_blank" class="text-gray-600 hover:text-accent transition">linkedin.com/in/yourprofile</a>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <i data-feather="phone" class="text-accent mr-4 mt-1"></i>
+                                <div>
+                                    <p class="font-bold text-gray-800">Phone</p>
+                                    <a href="tel:+1234567890" class="text-gray-600 hover:text-accent transition">+1 (234) 567-890</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2 md:pl-12">
+                    <div class="h-96 bg-gray-100 rounded-lg overflow-hidden border border-gray-200">
+                        <!-- Google Map Embed -->
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.2153735105417!2d-73.98784492437152!3d40.74844097139023!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9b3117469%3A0xd134e199a405a163!2sEmpire%20State%20Building!5e0!3m2!1sen!2sus!4v1629999999999!5m2!1sen!2sus" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white text-gray-600 py-12 border-t border-gray-100">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <h3 class="text-2xl font-bold text-primary mb-4">LeadHive</h3>
+                    <p class="text-gray-500">Transforming leads into revenue</p>
+                </div>
+                <div class="flex space-x-6">
+                    <a href="#" class="hover:text-accent transition"><i data-feather="linkedin" class="w-5 h-5"></i></a>
+                    <a href="#" class="hover:text-accent transition"><i data-feather="twitter" class="w-5 h-5"></i></a>
+                    <a href="#" class="hover:text-accent transition"><i data-feather="facebook" class="w-5 h-5"></i></a>
+                </div>
+            </div>
+            <div class="border-t border-gray-200 mt-8 pt-8 text-center text-gray-500">
+                <p>&copy; 2023 LeadHive. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        feather.replace();
+        
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
